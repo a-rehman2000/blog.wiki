@@ -1,5 +1,6 @@
 <p>I spent the last week clicking through merge games until my mouse hand cramped. Out of dozens of clones and cash grabs, I found 8 that are actually worth your time. These aren't just reskins&mdash;each one does something different enough to justify the tab space.</p>
 <p>Looking for more merge games to waste your afternoon on? Check out the full <a href="https://playgama.com/category/merge">merge games collection</a> for even more options.</p>
+<p data-pm-slice="1 1 []">Before purchasing games or digital products from any online marketplace, readers may ask, <a href="https://playze.io/stores/eneba">Is Eneba Safe</a>?</p>
 <div style="background: #f8f9fa; border-left: 4px solid #4caf50; padding: 20px;">
 <h2>TL;DR (Quick Summary)</h2>
 <ul>
